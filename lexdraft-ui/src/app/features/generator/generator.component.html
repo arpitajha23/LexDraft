@@ -1,0 +1,93 @@
+<div class="generator-container">
+
+    <div class="wizard-panel glass-card">
+        <div class="header">
+            <span class="material-icons title-icon">auto_awesome</span>
+            <h2>{{ 'GENERATOR.TITLE' | translate }}</h2>
+        </div>
+
+        <form [formGroup]="generatorForm" (ngSubmit)="onGenerate()">
+
+            <div class="input-group">
+                <label>{{ 'GENERATOR.DOC_TYPE' | translate }}</label>
+                <select formControlName="documentType" class="input-control select-control">
+                    <option value="RENT_AGREEMENT">{{ 'GENERATOR.DOC_TYPES.RENT_AGREEMENT' | translate }}</option>
+                    <option value="NDA">{{ 'GENERATOR.DOC_TYPES.NDA' | translate }}</option>
+                    <option value="EMPLOYMENT">{{ 'GENERATOR.DOC_TYPES.EMPLOYMENT' | translate }}</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <div class="input-group flex-1">
+                    <label>{{ 'GENERATOR.TONE' | translate }}</label>
+                    <select formControlName="tone" class="input-control select-control">
+                        <option value="PROFESSIONAL">{{ 'GENERATOR.TONES.PROFESSIONAL' | translate }}</option>
+                        <option value="SIMPLE">{{ 'GENERATOR.TONES.SIMPLE' | translate }}</option>
+                        <option value="STRICT">{{ 'GENERATOR.TONES.STRICT' | translate }}</option>
+                    </select>
+                </div>
+
+                <div class="input-group flex-1">
+                    <label>{{ 'GENERATOR.LANGUAGE' | translate }}</label>
+                    <select formControlName="language" class="input-control select-control">
+                        <option value="English">English</option>
+                        <option value="Hindi">हिंदी (Hindi)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>{{ 'GENERATOR.REQUIREMENTS' | translate }}</label>
+                <textarea formControlName="requirements" class="input-control textarea-control"
+                    placeholder="e.g. Landlord: John Doe, Tenant: Jane Smith, Rent: $1000/mo..." rows="5">
+        </textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" [disabled]="generatorForm.invalid || isGenerating">
+                <span *ngIf="!isGenerating" class="flex-center">
+                    <span class="material-icons btn-icon">magic_button</span>
+                    {{ 'GENERATOR.GENERATE_BTN' | translate }}
+                </span>
+                <span *ngIf="isGenerating" class="loader"></span>
+            </button>
+
+            <div class="error-msg" *ngIf="errorMessage">
+                <span class="material-icons">error_outline</span>
+                {{ errorMessage }}
+            </div>
+
+        </form>
+    </div>
+
+    <div class="preview-panel glass-card">
+        <div class="header">
+            <span class="material-icons title-icon">visibility</span>
+            <h2>{{ 'GENERATOR.PREVIEW_TITLE' | translate }}</h2>
+        </div>
+
+        <div class="preview-content-box" *ngIf="generatedContent; else noContent">
+            <div class="editor-placeholder">
+                <textarea class="preview-textarea" [value]="generatedContent" readonly></textarea>
+            </div>
+
+            <div class="actions-row">
+                <button class="btn-secondary" (click)="onSave()" [disabled]="isGenerating">
+                    <span class="material-icons">save</span>
+                    {{ 'GENERATOR.SAVE_BTN' | translate }}
+                </button>
+                <button class="btn-primary" (click)="onDownload()" [disabled]="!savedDocumentId">
+                    <span class="material-icons">download</span>
+                    {{ 'GENERATOR.DOWNLOAD_BTN' | translate }}
+                </button>
+            </div>
+        </div>
+
+        <ng-template #noContent>
+            <div class="empty-state">
+                <span class="material-icons empty-icon">document_scanner</span>
+                <p>Fill out the form and click generate to preview your document here.</p>
+            </div>
+        </ng-template>
+    </div>
+
+</div>

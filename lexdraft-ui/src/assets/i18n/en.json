@@ -1,0 +1,44 @@
+{
+    "APP": {
+        "TITLE": "LexDraft"
+    },
+    "NAV": {
+        "GENERATOR": "Generator",
+        "MY_DOCS": "My Documents",
+        "LOGIN": "Login",
+        "REGISTER": "Register",
+        "LOGOUT": "Logout"
+    },
+    "AUTH": {
+        "LOGIN_TITLE": "Sign In to LexDraft",
+        "REGISTER_TITLE": "Create an Account",
+        "EMAIL": "Email Address",
+        "PASSWORD": "Password",
+        "FULL_NAME": "Full Name",
+        "LOGIN_BTN": "Login",
+        "REGISTER_BTN": "Register",
+        "NO_ACCOUNT": "Don't have an account? Register here.",
+        "HAVE_ACCOUNT": "Already have an account? Login here."
+    },
+    "GENERATOR": {
+        "TITLE": "Create New Document",
+        "DOC_TYPE": "Document Type",
+        "TONE": "Tone",
+        "LANGUAGE": "Language",
+        "REQUIREMENTS": "Specific Requirements",
+        "GENERATE_BTN": "Generate Magic",
+        "PREVIEW_TITLE": "Document Preview",
+        "SAVE_BTN": "Save to Library",
+        "DOWNLOAD_BTN": "Download .docx",
+        "DOC_TYPES": {
+            "RENT_AGREEMENT": "Rent Agreement",
+            "NDA": "Non-Disclosure Agreement (NDA)",
+            "EMPLOYMENT": "Employment Contract"
+        },
+        "TONES": {
+            "PROFESSIONAL": "Professional",
+            "SIMPLE": "Simple/Plain English",
+            "STRICT": "Strict Legal"
+        }
+    }
+}

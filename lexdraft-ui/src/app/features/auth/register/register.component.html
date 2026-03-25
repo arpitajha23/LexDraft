@@ -1,0 +1,42 @@
+<div class="auth-container">
+    <div class="glass-card auth-card">
+        <div class="auth-header">
+            <span class="material-icons auth-icon">person_add</span>
+            <h2>{{ 'AUTH.REGISTER_TITLE' | translate }}</h2>
+        </div>
+
+        <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="auth-form">
+            <div class="input-group">
+                <label for="fullName">{{ 'AUTH.FULL_NAME' | translate }}</label>
+                <input id="fullName" type="text" formControlName="fullName" class="input-control" placeholder="John Doe"
+                    autocomplete="name" />
+            </div>
+
+            <div class="input-group">
+                <label for="email">{{ 'AUTH.EMAIL' | translate }}</label>
+                <input id="email" type="email" formControlName="email" class="input-control"
+                    placeholder="name@company.com" autocomplete="email" />
+            </div>
+
+            <div class="input-group">
+                <label for="password">{{ 'AUTH.PASSWORD' | translate }}</label>
+                <input id="password" type="password" formControlName="password" class="input-control"
+                    placeholder="••••••••" autocomplete="new-password" />
+            </div>
+
+            <div class="error-msg" *ngIf="errorMessage">
+                <span class="material-icons">error_outline</span>
+                {{ errorMessage }}
+            </div>
+
+            <button type="submit" class="btn-primary" [disabled]="registerForm.invalid || isLoading">
+                <span *ngIf="!isLoading">{{ 'AUTH.REGISTER_BTN' | translate }}</span>
+                <span *ngIf="isLoading" class="loader"></span>
+            </button>
+
+            <div class="auth-footer">
+                <a routerLink="/login">{{ 'AUTH.HAVE_ACCOUNT' | translate }}</a>
+            </div>
+        </form>
+    </div>
+</div>

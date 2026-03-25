@@ -1,0 +1,43 @@
+<nav class="navbar">
+  <div class="nav-brand">
+    <span class="material-icons logo-icon">gavel</span>
+    <h1>{{ 'APP.TITLE' | translate }}</h1>
+  </div>
+  
+  <div class="nav-links">
+    <ng-container *ngIf="authService.currentUser$ | async as user; else loggedOut">
+      <a routerLink="/generator" routerLinkActive="active" class="nav-item">
+        <span class="material-icons">description</span>
+        {{ 'NAV.GENERATOR' | translate }}
+      </a>
+      <a routerLink="/library" routerLinkActive="active" class="nav-item disabled">
+        <span class="material-icons">folder_special</span>
+        {{ 'NAV.MY_DOCS' | translate }}
+      </a>
+      
+      <div class="user-menu">
+        <span class="user-greeting">Hi, {{ user.fullName || 'User' }}</span>
+        <button class="nav-btn logout-btn" (click)="logout()">
+          <span class="material-icons">logout</span>
+          {{ 'NAV.LOGOUT' | translate }}
+        </button>
+      </div>
+    </ng-container>
+
+    <ng-template #loggedOut>
+      <a routerLink="/login" routerLinkActive="active" class="nav-item">
+        <span class="material-icons">login</span>
+        {{ 'NAV.LOGIN' | translate }}
+      </a>
+      <a routerLink="/register" routerLinkActive="active" class="nav-item">
+        <span class="material-icons">person_add</span>
+        {{ 'NAV.REGISTER' | translate }}
+      </a>
+    </ng-template>
+
+    <button class="lang-toggle" (click)="toggleLanguage()">
+      <span class="material-icons">translate</span>
+      {{ currentLang === 'en' ? 'A/अ' : 'अ/A' }}
+    </button>
+  </div>
+</nav>

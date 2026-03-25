@@ -1,0 +1,13 @@
+﻿  Determining projects to restore...
+  All projects are up-to-date for restore.
+D:\AIPOC\LexDraft.Api\Services\GeminiService.cs(1,7): error CS0246: The type or namespace name 'Google' could not be found (are you missing a using directive or an assembly reference?) [D:\AIPOC\LexDraft.Api\LexDraft.Api.csproj]
+D:\AIPOC\LexDraft.Api\Services\GeminiService.cs(7,26): error CS0246: The type or namespace name 'GenerativeModel' could not be found (are you missing a using directive or an assembly reference?) [D:\AIPOC\LexDraft.Api\LexDraft.Api.csproj]
+
+Build FAILED.
+
+D:\AIPOC\LexDraft.Api\Services\GeminiService.cs(1,7): error CS0246: The type or namespace name 'Google' could not be found (are you missing a using directive or an assembly reference?) [D:\AIPOC\LexDraft.Api\LexDraft.Api.csproj]
+D:\AIPOC\LexDraft.Api\Services\GeminiService.cs(7,26): error CS0246: The type or namespace name 'GenerativeModel' could not be found (are you missing a using directive or an assembly reference?) [D:\AIPOC\LexDraft.Api\LexDraft.Api.csproj]
+    0 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:01.57

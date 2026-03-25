@@ -1,0 +1,36 @@
+<div class="auth-container">
+    <div class="glass-card auth-card">
+        <div class="auth-header">
+            <span class="material-icons auth-icon">lock_open</span>
+            <h2>{{ 'AUTH.LOGIN_TITLE' | translate }}</h2>
+        </div>
+
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="auth-form">
+            <div class="input-group">
+                <label for="email">{{ 'AUTH.EMAIL' | translate }}</label>
+                <input id="email" type="email" formControlName="email" class="input-control"
+                    placeholder="name@company.com" autocomplete="email" />
+            </div>
+
+            <div class="input-group">
+                <label for="password">{{ 'AUTH.PASSWORD' | translate }}</label>
+                <input id="password" type="password" formControlName="password" class="input-control"
+                    placeholder="••••••••" autocomplete="current-password" />
+            </div>
+
+            <div class="error-msg" *ngIf="errorMessage">
+                <span class="material-icons">error_outline</span>
+                {{ errorMessage }}
+            </div>
+
+            <button type="submit" class="btn-primary" [disabled]="loginForm.invalid || isLoading">
+                <span *ngIf="!isLoading">{{ 'AUTH.LOGIN_BTN' | translate }}</span>
+                <span *ngIf="isLoading" class="loader"></span>
+            </button>
+
+            <div class="auth-footer">
+                <a routerLink="/register">{{ 'AUTH.NO_ACCOUNT' | translate }}</a>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,44 @@
+{
+    "APP": {
+        "TITLE": "LexDraft (लेक्सड्राफ्ट)"
+    },
+    "NAV": {
+        "GENERATOR": "निर्माता (Generator)",
+        "MY_DOCS": "मेरे दस्तावेज़",
+        "LOGIN": "लॉग इन",
+        "REGISTER": "रजिस्टर",
+        "LOGOUT": "लॉग आउट"
+    },
+    "AUTH": {
+        "LOGIN_TITLE": "LexDraft में साइन इन करें",
+        "REGISTER_TITLE": "खाता बनाएं",
+        "EMAIL": "ईमेल पता",
+        "PASSWORD": "पासवर्ड",
+        "FULL_NAME": "पूरा नाम",
+        "LOGIN_BTN": "लॉग इन",
+        "REGISTER_BTN": "रजिस्टर",
+        "NO_ACCOUNT": "खाता नहीं है? यहाँ रजिस्टर करें।",
+        "HAVE_ACCOUNT": "पहले से खाता है? यहाँ लॉग इन करें।"
+    },
+    "GENERATOR": {
+        "TITLE": "नया दस्तावेज़ बनाएँ",
+        "DOC_TYPE": "दस्तावेज़ का प्रकार",
+        "TONE": "स्वर (Tone)",
+        "LANGUAGE": "भाषा",
+        "REQUIREMENTS": "विशिष्ट आवश्यकताएँ",
+        "GENERATE_BTN": "दस्तावेज़ बनाएँ",
+        "PREVIEW_TITLE": "दस्तावेज़ पूर्वावलोकन",
+        "SAVE_BTN": "सहेजें",
+        "DOWNLOAD_BTN": "डाउनलोड .docx",
+        "DOC_TYPES": {
+            "RENT_AGREEMENT": "किराया समझौता",
+            "NDA": "गोपनीयता समझौता (NDA)",
+            "EMPLOYMENT": "रोजगार अनुबंध"
+        },
+        "TONES": {
+            "PROFESSIONAL": "पेशेवर",
+            "SIMPLE": "सरल हिंदी",
+            "STRICT": "सख्त कानूनी"
+        }
+    }
+}
