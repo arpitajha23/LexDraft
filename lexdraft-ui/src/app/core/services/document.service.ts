@@ -43,7 +43,7 @@ export class DocumentService {
         });
     }
 
-    download(id: number): void {
-        window.open(`${this.apiUrl}/${id}/download`, '_blank');
+    download(id: number): Observable<Blob> {
+        return this.http.get(`${this.apiUrl}/${id}/download`, { responseType: 'blob' });
     }
 }

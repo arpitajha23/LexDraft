@@ -1,0 +1,54 @@
+{
+    "APP": {
+        "TITLE": "LexDraft (लेक्सड्राफ्ट)"
+    },
+    "NAV": {
+        "GENERATOR": "निर्माता (Generator)",
+        "MY_DOCS": "मेरे दस्तावेज़",
+        "LOGIN": "लॉग इन",
+        "REGISTER": "रजिस्टर",
+        "LOGOUT": "लॉग आउट"
+    },
+    "AUTH": {
+        "LOGIN_TITLE": "LexDraft में साइन इन करें",
+        "REGISTER_TITLE": "खाता बनाएं",
+        "EMAIL": "ईमेल पता",
+        "PASSWORD": "पासवर्ड",
+        "FULL_NAME": "पूरा नाम",
+        "LOGIN_BTN": "लॉग इन",
+        "REGISTER_BTN": "रजिस्टर",
+        "NO_ACCOUNT": "खाता नहीं है? यहाँ रजिस्टर करें।",
+        "HAVE_ACCOUNT": "पहले से खाता है? यहाँ लॉग इन करें।"
+    },
+    "GENERATOR": {
+        "DOC_SETTINGS": "दस्तावेज़ सेटिंग्स",
+        "DOC_TYPE": "दस्तावेज़ का प्रकार",
+        "DOC_TONE": "दस्तावेज़ का टोन",
+        "LANGUAGE": "भाषा",
+        "JURISDICTION": "अधिकार क्षेत्र / देश",
+        "REQUIREMENTS": "आपकी आवश्यकताएं",
+        "REQ_PLACEHOLDER": "उदा., 11 महीने के लिए मुंबई में एक 2BHK फ्लैट के लिए किराये का समझौता...",
+        "GENERATE_BTN": "दस्तावेज़ उत्पन्न करें",
+        "PREVIEW_TITLE": "उत्पन्न दस्तावेज़",
+        "READY_TITLE": "ड्राफ्ट करने के लिए तैयार",
+        "READY_DESC": "एक दस्तावेज़ प्रकार चुनें, टोन चुनें, अपनी आवश्यकताएं जोड़ें और जेनरेट पर क्लिक करें।",
+        "SAVE_BTN": "सहेजें",
+        "DOWNLOAD_BTN": "डाउनलोड",
+        "DOC_TYPES": {
+            "RENT_AGREEMENT": "किराया समझौता",
+            "OFFER_LETTER": "प्रस्ताव पत्र",
+            "NDA": "एनडीए (NDA)",
+            "SALE_AGREEMENT": "बिक्री समझौता",
+            "LEGAL_NOTICE": "कानूनी नोटिस",
+            "PARTNERSHIP": "साझेदारी",
+            "POWER_OF_ATTORNEY": "मुख्तारनामा",
+            "SERVICE_AGREEMENT": "सेवा समझौता"
+        },
+        "TONES": {
+            "PROFESSIONAL": "औपचारिक और कानूनी",
+            "SIMPLE": "सरल और स्पष्ट",
+            "STRICT": "सख्त और दृढ़",
+            "FRIENDLY": "मैत्रीपूर्ण और पारस्परिक"
+        }
+    }
+}

@@ -1,6 +1,6 @@
 .auth-container {
     width: 100%;
-    max-width: 440px;
+    max-width: 800px;
     margin: 0 auto;
     animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }

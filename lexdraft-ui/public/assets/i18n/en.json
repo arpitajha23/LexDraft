@@ -1,0 +1,54 @@
+{
+    "APP": {
+        "TITLE": "LexDraft"
+    },
+    "NAV": {
+        "GENERATOR": "Generator",
+        "MY_DOCS": "My Documents",
+        "LOGIN": "Login",
+        "REGISTER": "Register",
+        "LOGOUT": "Logout"
+    },
+    "AUTH": {
+        "LOGIN_TITLE": "Sign In to LexDraft",
+        "REGISTER_TITLE": "Create an Account",
+        "EMAIL": "Email Address",
+        "PASSWORD": "Password",
+        "FULL_NAME": "Full Name",
+        "LOGIN_BTN": "Login",
+        "REGISTER_BTN": "Register",
+        "NO_ACCOUNT": "Don't have an account? Register here.",
+        "HAVE_ACCOUNT": "Already have an account? Login here."
+    },
+    "GENERATOR": {
+        "DOC_SETTINGS": "Document settings",
+        "DOC_TYPE": "Document Type",
+        "DOC_TONE": "Document Tone",
+        "LANGUAGE": "Language",
+        "JURISDICTION": "JURISDICTION / COUNTRY",
+        "REQUIREMENTS": "YOUR REQUIREMENTS",
+        "REQ_PLACEHOLDER": "e.g., A residential rent agreement for a 2BHK flat in Mumbai for 11 months...",
+        "GENERATE_BTN": "Generate Document",
+        "PREVIEW_TITLE": "Generated Document",
+        "READY_TITLE": "Ready to Draft",
+        "READY_DESC": "Select a document type, choose tone, add your requirements and click Generate.",
+        "SAVE_BTN": "Save",
+        "DOWNLOAD_BTN": "Download",
+        "DOC_TYPES": {
+            "RENT_AGREEMENT": "Rent Agreement",
+            "OFFER_LETTER": "Offer Letter",
+            "NDA": "NDA",
+            "SALE_AGREEMENT": "Sale Agreement",
+            "LEGAL_NOTICE": "Legal Notice",
+            "PARTNERSHIP": "Partnership",
+            "POWER_OF_ATTORNEY": "Power of Attorney",
+            "SERVICE_AGREEMENT": "Service Agreement"
+        },
+        "TONES": {
+            "PROFESSIONAL": "Formal & Legal",
+            "SIMPLE": "Simple & Plain",
+            "STRICT": "Strict & Firm",
+            "FRIENDLY": "Friendly & Mutual"
+        }
+    }
+}

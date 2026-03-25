@@ -1,17 +1,22 @@
-<nav class="navbar">
+<nav class="navbar animate-fade-in">
   <div class="nav-brand">
-    <span class="material-icons logo-icon">gavel</span>
-    <h1>{{ 'APP.TITLE' | translate }}</h1>
+    <div class="logo-circle">
+      <span class="material-icons logo-icon">balance</span>
+    </div>
+    <div class="brand-text">
+      <h1>{{ 'APP.TITLE' | translate }}</h1>
+      <p class="brand-subtitle">Professional Legal Document Generator</p>
+    </div>
   </div>
   
   <div class="nav-links">
     <ng-container *ngIf="authService.currentUser$ | async as user; else loggedOut">
       <a routerLink="/generator" routerLinkActive="active" class="nav-item">
-        <span class="material-icons">description</span>
+        <span class="material-icons">auto_awesome</span>
         {{ 'NAV.GENERATOR' | translate }}
       </a>
       <a routerLink="/library" routerLinkActive="active" class="nav-item disabled">
-        <span class="material-icons">folder_special</span>
+        <span class="material-icons">history_edu</span>
         {{ 'NAV.MY_DOCS' | translate }}
       </a>
       
@@ -30,13 +35,13 @@
         {{ 'NAV.LOGIN' | translate }}
       </a>
       <a routerLink="/register" routerLinkActive="active" class="nav-item">
-        <span class="material-icons">person_add</span>
+        <span class="material-icons">how_to_reg</span>
         {{ 'NAV.REGISTER' | translate }}
       </a>
     </ng-template>
 
     <button class="lang-toggle" (click)="toggleLanguage()">
-      <span class="material-icons">translate</span>
+      <span class="material-icons">g_translate</span>
       {{ currentLang === 'en' ? 'A/अ' : 'अ/A' }}
     </button>
   </div>

@@ -21,24 +21,34 @@
         "HAVE_ACCOUNT": "पहले से खाता है? यहाँ लॉग इन करें।"
     },
     "GENERATOR": {
-        "TITLE": "नया दस्तावेज़ बनाएँ",
+        "DOC_SETTINGS": "दस्तावेज़ सेटिंग्स",
         "DOC_TYPE": "दस्तावेज़ का प्रकार",
-        "TONE": "स्वर (Tone)",
+        "DOC_TONE": "दस्तावेज़ का टोन",
         "LANGUAGE": "भाषा",
-        "REQUIREMENTS": "विशिष्ट आवश्यकताएँ",
-        "GENERATE_BTN": "दस्तावेज़ बनाएँ",
-        "PREVIEW_TITLE": "दस्तावेज़ पूर्वावलोकन",
+        "JURISDICTION": "अधिकार क्षेत्र / देश",
+        "REQUIREMENTS": "आपकी आवश्यकताएं",
+        "REQ_PLACEHOLDER": "उदा., 11 महीने के लिए मुंबई में एक 2BHK फ्लैट के लिए किराये का समझौता...",
+        "GENERATE_BTN": "दस्तावेज़ उत्पन्न करें",
+        "PREVIEW_TITLE": "उत्पन्न दस्तावेज़",
+        "READY_TITLE": "ड्राफ्ट करने के लिए तैयार",
+        "READY_DESC": "एक दस्तावेज़ प्रकार चुनें, टोन चुनें, अपनी आवश्यकताएं जोड़ें और जेनरेट पर क्लिक करें।",
         "SAVE_BTN": "सहेजें",
-        "DOWNLOAD_BTN": "डाउनलोड .docx",
+        "DOWNLOAD_BTN": "डाउनलोड",
         "DOC_TYPES": {
             "RENT_AGREEMENT": "किराया समझौता",
-            "NDA": "गोपनीयता समझौता (NDA)",
-            "EMPLOYMENT": "रोजगार अनुबंध"
+            "OFFER_LETTER": "प्रस्ताव पत्र",
+            "NDA": "एनडीए (NDA)",
+            "SALE_AGREEMENT": "बिक्री समझौता",
+            "LEGAL_NOTICE": "कानूनी नोटिस",
+            "PARTNERSHIP": "साझेदारी",
+            "POWER_OF_ATTORNEY": "मुख्तारनामा",
+            "SERVICE_AGREEMENT": "सेवा समझौता"
         },
         "TONES": {
-            "PROFESSIONAL": "पेशेवर",
-            "SIMPLE": "सरल हिंदी",
-            "STRICT": "सख्त कानूनी"
+            "PROFESSIONAL": "औपचारिक और कानूनी",
+            "SIMPLE": "सरल और स्पष्ट",
+            "STRICT": "सख्त और दृढ़",
+            "FRIENDLY": "मैत्रीपूर्ण और पारस्परिक"
         }
     }
 }

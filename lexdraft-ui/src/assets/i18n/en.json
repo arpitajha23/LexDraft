@@ -21,24 +21,34 @@
         "HAVE_ACCOUNT": "Already have an account? Login here."
     },
     "GENERATOR": {
-        "TITLE": "Create New Document",
+        "DOC_SETTINGS": "Document settings",
         "DOC_TYPE": "Document Type",
-        "TONE": "Tone",
+        "DOC_TONE": "Document Tone",
         "LANGUAGE": "Language",
-        "REQUIREMENTS": "Specific Requirements",
-        "GENERATE_BTN": "Generate Magic",
-        "PREVIEW_TITLE": "Document Preview",
-        "SAVE_BTN": "Save to Library",
-        "DOWNLOAD_BTN": "Download .docx",
+        "JURISDICTION": "JURISDICTION / COUNTRY",
+        "REQUIREMENTS": "YOUR REQUIREMENTS",
+        "REQ_PLACEHOLDER": "e.g., A residential rent agreement for a 2BHK flat in Mumbai for 11 months...",
+        "GENERATE_BTN": "Generate Document",
+        "PREVIEW_TITLE": "Generated Document",
+        "READY_TITLE": "Ready to Draft",
+        "READY_DESC": "Select a document type, choose tone, add your requirements and click Generate.",
+        "SAVE_BTN": "Save",
+        "DOWNLOAD_BTN": "Download",
         "DOC_TYPES": {
             "RENT_AGREEMENT": "Rent Agreement",
-            "NDA": "Non-Disclosure Agreement (NDA)",
-            "EMPLOYMENT": "Employment Contract"
+            "OFFER_LETTER": "Offer Letter",
+            "NDA": "NDA",
+            "SALE_AGREEMENT": "Sale Agreement",
+            "LEGAL_NOTICE": "Legal Notice",
+            "PARTNERSHIP": "Partnership",
+            "POWER_OF_ATTORNEY": "Power of Attorney",
+            "SERVICE_AGREEMENT": "Service Agreement"
         },
         "TONES": {
-            "PROFESSIONAL": "Professional",
-            "SIMPLE": "Simple/Plain English",
-            "STRICT": "Strict Legal"
+            "PROFESSIONAL": "Formal & Legal",
+            "SIMPLE": "Simple & Plain",
+            "STRICT": "Strict & Firm",
+            "FRIENDLY": "Friendly & Mutual"
         }
     }
 }

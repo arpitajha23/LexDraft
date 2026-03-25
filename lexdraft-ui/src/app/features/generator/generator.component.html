@@ -1,93 +1,137 @@
-<div class="generator-container">
-
-    <div class="wizard-panel glass-card">
-        <div class="header">
-            <span class="material-icons title-icon">auto_awesome</span>
-            <h2>{{ 'GENERATOR.TITLE' | translate }}</h2>
+<div class="premium-generator-layout animate-fade-in">
+    
+    <!-- Left Sidebar: Settings -->
+    <aside class="settings-sidebar glass-card">
+        <div class="sidebar-header">
+            <span class="material-icons accent-icon">tune</span>
+            <h3>{{ 'GENERATOR.DOC_SETTINGS' | translate }}</h3>
         </div>
 
-        <form [formGroup]="generatorForm" (ngSubmit)="onGenerate()">
+        <form [formGroup]="generatorForm" (ngSubmit)="onGenerate()" class="generator-form">
+            
+            <!-- Document Type Selection -->
+            <div class="section">
+                <div class="section-title-row">
+                    <span class="material-icons section-icon-premium">description</span>
+                    <h3 class="section-title-premium">{{ 'GENERATOR.DOC_TYPE' | translate }}</h3>
+                </div>
+                <div class="doc-type-grid">
+                    <div *ngFor="let doc of docTypes" 
+                         [class.selected]="generatorForm.get('documentType')?.value === doc.id"
+                         (click)="setDocumentType(doc.id)"
+                         class="type-card">
+                        <span class="type-emoji">{{ doc.icon }}</span>
+                        <span class="card-label">{{ 'GENERATOR.DOC_TYPES.' + doc.id | translate }}</span>
+                        <div class="check-badge-minimal" *ngIf="generatorForm.get('documentType')?.value === doc.id">
+                            <span class="material-icons">check</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-            <div class="input-group">
-                <label>{{ 'GENERATOR.DOC_TYPE' | translate }}</label>
-                <select formControlName="documentType" class="input-control select-control">
-                    <option value="RENT_AGREEMENT">{{ 'GENERATOR.DOC_TYPES.RENT_AGREEMENT' | translate }}</option>
-                    <option value="NDA">{{ 'GENERATOR.DOC_TYPES.NDA' | translate }}</option>
-                    <option value="EMPLOYMENT">{{ 'GENERATOR.DOC_TYPES.EMPLOYMENT' | translate }}</option>
+            <!-- Document Tone Selection -->
+            <div class="section">
+                <div class="section-title-row">
+                    <span class="type-emoji-title">🎭</span>
+                    <h3 class="section-title-premium">{{ 'GENERATOR.DOC_TONE' | translate }}</h3>
+                </div>
+                <div class="tone-pill-group">
+                    <div *ngFor="let tone of tones"
+                         [class.selected]="generatorForm.get('tone')?.value === tone.id"
+                         (click)="setTone(tone.id)"
+                         class="tone-pill">
+                        {{ 'GENERATOR.TONES.' + tone.id | translate }}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Language Selection -->
+            <div class="section">
+                <label class="section-label">
+                    <span class="material-icons">language</span>
+                    {{ 'GENERATOR.LANGUAGE' | translate }}
+                </label>
+                <div class="lang-pill-group">
+                    <div *ngFor="let lang of languages"
+                         [class.selected]="generatorForm.get('language')?.value === lang.id"
+                         (click)="setLanguage(lang.id)"
+                         class="lang-pill">
+                        {{ lang.label }}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jurisdiction Selection -->
+            <div class="section">
+                <label class="premium-label">{{ 'GENERATOR.JURISDICTION' | translate }}</label>
+                <select formControlName="jurisdiction" class="input-control select-control">
+                    <option value="IN India">IN India</option>
+                    <option value="US USA">US USA</option>
+                    <option value="UK United Kingdom">UK United Kingdom</option>
                 </select>
             </div>
 
-            <div class="row">
-                <div class="input-group flex-1">
-                    <label>{{ 'GENERATOR.TONE' | translate }}</label>
-                    <select formControlName="tone" class="input-control select-control">
-                        <option value="PROFESSIONAL">{{ 'GENERATOR.TONES.PROFESSIONAL' | translate }}</option>
-                        <option value="SIMPLE">{{ 'GENERATOR.TONES.SIMPLE' | translate }}</option>
-                        <option value="STRICT">{{ 'GENERATOR.TONES.STRICT' | translate }}</option>
-                    </select>
-                </div>
-
-                <div class="input-group flex-1">
-                    <label>{{ 'GENERATOR.LANGUAGE' | translate }}</label>
-                    <select formControlName="language" class="input-control select-control">
-                        <option value="English">English</option>
-                        <option value="Hindi">हिंदी (Hindi)</option>
-                    </select>
+            <!-- Requirements -->
+            <div class="section">
+                <label class="premium-label">{{ 'GENERATOR.REQUIREMENTS' | translate }}</label>
+                <div class="textarea-wrapper">
+                    <textarea 
+                        formControlName="requirements"
+                        class="premium-textarea"
+                        [placeholder]="'GENERATOR.REQ_PLACEHOLDER' | translate"
+                        rows="4"></textarea>
                 </div>
             </div>
 
-            <div class="input-group">
-                <label>{{ 'GENERATOR.REQUIREMENTS' | translate }}</label>
-                <textarea formControlName="requirements" class="input-control textarea-control"
-                    placeholder="e.g. Landlord: John Doe, Tenant: Jane Smith, Rent: $1000/mo..." rows="5">
-        </textarea>
-            </div>
-
-            <button type="submit" class="btn-primary" [disabled]="generatorForm.invalid || isGenerating">
-                <span *ngIf="!isGenerating" class="flex-center">
-                    <span class="material-icons btn-icon">magic_button</span>
-                    {{ 'GENERATOR.GENERATE_BTN' | translate }}
-                </span>
-                <span *ngIf="isGenerating" class="loader"></span>
+            <!-- Generate Button -->
+            <button type="submit" class="generate-btn" [disabled]="generatorForm.invalid || isGenerating">
+                <span class="material-icons magic-icon" *ngIf="!isGenerating">auto_awesome</span>
+                <span *ngIf="!isGenerating">{{ 'GENERATOR.GENERATE_BTN' | translate }}</span>
+                <div class="loader-container" *ngIf="isGenerating">
+                    <span class="premium-loader"></span>
+                </div>
             </button>
 
-            <div class="error-msg" *ngIf="errorMessage">
-                <span class="material-icons">error_outline</span>
+            <div class="error-msg animate-fade-in" *ngIf="errorMessage">
+                <span class="material-icons">warning_amber</span>
                 {{ errorMessage }}
             </div>
-
         </form>
-    </div>
+    </aside>
 
-    <div class="preview-panel glass-card">
-        <div class="header">
-            <span class="material-icons title-icon">visibility</span>
-            <h2>{{ 'GENERATOR.PREVIEW_TITLE' | translate }}</h2>
-        </div>
-
-        <div class="preview-content-box" *ngIf="generatedContent; else noContent">
-            <div class="editor-placeholder">
-                <textarea class="preview-textarea" [value]="generatedContent" readonly></textarea>
+    <!-- Right Panel: Preview -->
+    <main class="preview-area">
+        <div class="preview-header">
+            <div class="section-title-row">
+                <span class="material-icons section-icon-premium">visibility</span>
+                <h3 class="section-title-premium">{{ 'GENERATOR.PREVIEW_TITLE' | translate }}</h3>
             </div>
-
-            <div class="actions-row">
-                <button class="btn-secondary" (click)="onSave()" [disabled]="isGenerating">
+            
+            <div class="preview-actions" *ngIf="generatedContent">
+                <button class="btn-action-outline" (click)="onSave()" [disabled]="isGenerating">
                     <span class="material-icons">save</span>
                     {{ 'GENERATOR.SAVE_BTN' | translate }}
                 </button>
-                <button class="btn-primary" (click)="onDownload()" [disabled]="!savedDocumentId">
+                <button class="btn-action-gold" (click)="onDownload()" [disabled]="!savedDocumentId">
                     <span class="material-icons">download</span>
                     {{ 'GENERATOR.DOWNLOAD_BTN' | translate }}
                 </button>
             </div>
         </div>
 
-        <ng-template #noContent>
-            <div class="empty-state">
-                <span class="material-icons empty-icon">document_scanner</span>
-                <p>Fill out the form and click generate to preview your document here.</p>
+        <div class="preview-container glass-card" [class.has-content]="generatedContent">
+            <div class="paper-canvas" *ngIf="generatedContent; else noContent">
+                <div class="paper-accent-top"></div>
+                <textarea class="document-text document-editor" [(ngModel)]="generatedContent"></textarea>
             </div>
-        </ng-template>
-    </div>
 
-</div>
+            <ng-template #noContent>
+                <div class="empty-preview">
+                    <div class="scales-icon">⚖️</div>
+                    <h2 class="empty-title">{{ 'GENERATOR.READY_TITLE' | translate }}</h2>
+                    <p class="empty-text">{{ 'GENERATOR.READY_DESC' | translate }}</p>
+                </div>
+            </ng-template>
+        </div>
+    </main>
+</div>

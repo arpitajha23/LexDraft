@@ -8,7 +8,7 @@ export const routes: Routes = [
     {
         path: 'generator',
         loadComponent: () => import('./features/generator/generator.component').then(m => m.GeneratorComponent),
-        canActivate: [authGuard]
+        // canActivate: [authGuard]
     },
     { path: '**', redirectTo: 'generator' }
 ];
